@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+75
+'programa para revolver la ecuación cuadratica mediante la formula general'
+4
+1
+47
+'deme los coeficientes a, b y c de la ecuación'
+5
+1
+5
+a,b,c
+6
+2
+2
+x1
+26
+(-b+sqrt(b^2-4*a*c))/(2*a)
+2
+x2
+26
+(-b-sqrt(b^2-4*a*c))/(2*a)
+4
+1
+56
+'la solución x1 es igual a  ',x1,'  yx2 es igual a  ',x2
+1
